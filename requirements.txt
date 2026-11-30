@@ -1,0 +1,4 @@
+mcp>=1,<2
+autogen-agentchat
+autogen-ext[openai,mcp]
+streamlit
